@@ -1,4 +1,4 @@
-FROM nodered/node-red:latest
+FROM nodered/node-red:5-debian
 
 COPY --chown=node-red:root entrypoint.sh package.json /usr/src/node-red/
 # Install node-red-cluster storage module
